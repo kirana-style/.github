@@ -3,6 +3,9 @@ contact_links:
   - name: Security issue
     url: https://github.com/kirana-style/.github/blob/main/SECURITY.md
     about: Report vulnerabilities privately, never in a public issue.
-  - name: Question
-    url: https://kirana.style
+  - name: Question about Kirana
+    url: https://kirana.style/docs
     about: The documentation answers most questions.
+  - name: Question about Kirana UI or Kirana Primitives
+    url: https://ui.kirana.style/docs
+    about: Every component's page, with its examples, for each framework.
