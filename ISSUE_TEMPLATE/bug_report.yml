@@ -20,8 +20,8 @@ body:
   - type: textarea
     id: doctor
     attributes:
-      label: Output of `npx kirana doctor --json`
-      description: Versions, engine, framework and bundler, in one paste.
+      label: Output of `npx kirana-style doctor --json`
+      description: Versions, engine, framework and bundler, in one paste. For Kirana Primitives, or a site, write the package or the page, your framework and your browser instead.
       render: json
     validations:
       required: true

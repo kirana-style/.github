@@ -17,6 +17,7 @@ Kirana is before 1.0. Security fixes are released for the latest minor version o
 
 ## Scope
 
-Everything published from this organization: the `kirana` command line, the npm packages, the
-template helpers for PHP, Ruby and Elixir, and the editor extensions. Kirana's packages run no
+Everything published from this organization: the `kirana-style` command line, the npm packages
+(`@kirana-style/*` and `@kirana-ui/*`), the components Kirana UI's registry serves, the template
+helpers for PHP, Ruby and Elixir, and the editor extensions. Kirana's packages run no
 install scripts; a published package that does is a vulnerability.
